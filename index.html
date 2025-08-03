@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TexPay - Banco Digital</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">TexPay</h1>
+            <nav class="nav">
+                <a href="#home">Início</a>
+                <a href="#beneficios">Benefícios</a>
+                <a href="#recursos">Recursos</a>
+                <a href="#seguranca">Segurança</a>
+                <a href="#app">App</a>
+            </nav>
+            <div class="nav-right">
+                <a href="login.html" class="btn-login">Login</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h2>TexPay<br><span>seu banco digital.</span></h2>
+                <p>Com TexPay, você pode realizar transferências bancárias com zero taxa e pagar suas contas.</p>
+                
+                <div class="benefits-list">
+                    <div class="benefit-item">
+                        <span class="check-icon">✓</span>
+                        <span>Transferência instantânea</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="check-icon">✓</span>
+                        <span>Pagamentos em todo o mundo</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="check-icon">✓</span>
+                        <span>Sem taxas absurdas</span>
+                    </div>
+                    <div class="benefit-item">
+                        <span class="check-icon">✓</span>
+                        <span>100% pensando em você</span>
+                    </div>
+                </div>
+
+                <div class="hero-buttons">
+                    <button class="btn-primary">Abrir uma conta →</button>
+                    <div class="download-buttons">
+                        <div class="download-icon">🍎</div>
+                        <div class="download-icon">📱</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="cards-container">
+                    <div class="card card-back">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <span>TexPay</span>
+                                <div class="card-chip"></div>
+                            </div>
+                            <div class="card-number">1234 5678 9012 3456</div>
+                            <div class="card-info">
+                                <span>VALID THRU</span>
+                                <span>12/28</span>
+                            </div>
+                            <div class="card-name">JOÃO SILVA</div>
+                            <div class="card-brand">VISA</div>
+                        </div>
+                    </div>
+                    <div class="card card-front">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <span>TexPay</span>
+                                <div class="card-chip"></div>
+                            </div>
+                            <div class="card-number">**** **** **** 7890</div>
+                            <div class="card-info">
+                                <span>VALID THRU</span>
+                                <span>08/27</span>
+                            </div>
+                            <div class="card-name">MARIA SANTOS</div>
+                            <div class="card-brand">MASTERCARD</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="2500000">11.758</h3>
+                    <p>Clientes ativos</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="15000000000">5.235.201,23</h3>
+                    <p>Transacionado (R$)</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="99.9">99.9</h3>
+                    <p>Uptime (%)</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number" data-target="4.8">6.518</h3>
+                    <p>Avaliação nas lojas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="beneficios">
+        <div class="container">
+            <h2>Por que escolher o TexPay?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔒</div>
+                    <h3>Segurança Total</h3>
+                    <p>Seus dados protegidos com criptografia de ponta e autenticação biométrica</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Rapidez</h3>
+                    <p>Transferências instantâneas 24h por dia, 7 dias por semana</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Zero Taxas</h3>
+                    <p>Sem taxas abusivas em suas transações e transferências</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📱</div>
+                    <h3>App Intuitivo</h3>
+                    <p>Interface simples e moderna para todas as suas operações</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🌍</div>
+                    <h3>Global</h3>
+                    <p>Use seu cartão em qualquer lugar do mundo sem complicações</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>Suporte 24/7</h3>
+                    <p>Atendimento especializado disponível a qualquer hora</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="recursos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tudo que você precisa em um só lugar</h2>
+                <p>Descubra todos os recursos que fazem do TexPay o banco digital mais completo</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-content">
+                        <div class="feature-icon">💳</div>
+                        <h3>Cartão sem anuidade</h3>
+                        <p>Cartão de crédito e débito sem taxas escondidas. Controle total pelo app.</p>
+                        <ul>
+                            <li>Sem anuidade para sempre</li>
+                            <li>Cashback em todas as compras</li>
+                            <li>Limite pré-aprovado</li>
+                        </ul>
+                    </div>
+                    <div class="feature-image">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="app-header">
+                                    <span>Meu Cartão</span>
+                                </div>
+                                <div class="mini-card">
+                                    <span>TexPay</span>
+                                    <span>**** 7890</span>
+                                </div>
+                                <div class="card-info-mini">
+                                    <div>Limite disponível</div>
+                                    <div>R$ 5.000,00</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feature-item reverse">
+                    <div class="feature-content">
+                        <div class="feature-icon">📊</div>
+                        <h3>Investimentos inteligentes</h3>
+                        <p>Faça seu dinheiro render mais com nossas opções de investimento.</p>
+                        <ul>
+                            <li>CDB com 100% do CDI</li>
+                            <li>Tesouro Direto</li>
+                            <li>Fundos de investimento</li>
+                        </ul>
+                    </div>
+                    <div class="feature-image">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="app-header">
+                                    <span>Investimentos</span>
+                                </div>
+                                <div class="investment-card">
+                                    <div class="investment-item">
+                                        <span>CDB TexPay</span>
+                                        <span class="positive">+12,5%</span>
+                                    </div>
+                                    <div class="investment-item">
+                                        <span>Tesouro Selic</span>
+                                        <span class="positive">+11,8%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-content">
+                        <div class="feature-icon">🔄</div>
+                        <h3>PIX e transferências</h3>
+                        <p>Envie e receba dinheiro na hora, sem complicação e sem taxas.</p>
+                        <ul>
+                            <li>PIX 24h gratuito</li>
+                            <li>Transferências ilimitadas</li>
+                            <li>QR Code para pagamentos</li>
+                        </ul>
+                    </div>
+                    <div class="feature-image">
+                        <div class="phone-mockup">
+                            <div class="phone-screen">
+                                <div class="app-header">
+                                    <span>PIX</span>
+                                </div>
+                                <div class="pix-options">
+                                    <div class="pix-option">📱 Celular</div>
+                                    <div class="pix-option">📧 E-mail</div>
+                                    <div class="pix-option">🆔 CPF</div>
+                                    <div class="pix-option">🔑 Chave</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>Como funciona</h2>
+                <p>Abra sua conta em poucos minutos</p>
+            </div>
+            
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Baixe o app</h3>
+                        <p>Disponível para iOS e Android</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Faça seu cadastro</h3>
+                        <p>Apenas com CPF e selfie</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Conta aprovada</h3>
+                        <p>Em poucos minutos você já pode usar</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Cartão em casa</h3>
+                        <p>Receba seu cartão sem custo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Section -->
+    <section class="security" id="seguranca">
+        <div class="container">
+            <div class="security-content">
+                <div class="security-text">
+                    <h2>Sua segurança é nossa prioridade</h2>
+                    <p>Utilizamos as mais avançadas tecnologias de segurança para proteger seus dados e seu dinheiro.</p>
+                    
+                    <div class="security-features">
+                        <div class="security-feature">
+                            <div class="security-icon">🔐</div>
+                            <div>
+                                <h4>Criptografia de ponta</h4>
+                                <p>Todos os dados são criptografados com padrão bancário</p>
+                            </div>
+                        </div>
+                        <div class="security-feature">
+                            <div class="security-icon">👆</div>
+                            <div>
+                                <h4>Biometria</h4>
+                                <p>Acesso seguro com digital e reconhecimento facial</p>
+                            </div>
+                        </div>
+                        <div class="security-feature">
+                            <div class="security-icon">🛡️</div>
+                            <div>
+                                <h4>Monitoramento 24h</h4>
+                                <p>Sistema inteligente de detecção de fraudes</p>
+                            </div>
+                        </div>
+                        <div class="security-feature">
+                            <div class="security-icon">🏦</div>
+                            <div>
+                                <h4>Regulamentado pelo Banco Central</h4>
+                                <p>Instituição autorizada e fiscalizada pelo BACEN</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="security-image">
+                    <div class="security-visual">
+                        <div class="shield">🛡️</div>
+                        <div class="security-rings">
+                            <div class="ring ring-1"></div>
+                            <div class="ring ring-2"></div>
+                            <div class="ring ring-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>O que nossos clientes dizem</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Melhor banco digital que já usei. App super intuitivo e sem taxas abusivas!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨</div>
+                        <div>
+                            <strong>Carlos Silva</strong>
+                            <span>Empresário</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Atendimento excepcional e transferências super rápidas. Recomendo!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩</div>
+                        <div>
+                            <strong>Ana Costa</strong>
+                            <span>Designer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Finalmente um banco que pensa no cliente. Zero burocracia!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨</div>
+                        <div>
+                            <strong>Pedro Santos</strong>
+                            <span>Desenvolvedor</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Section -->
+    <section class="app-section" id="app">
+        <div class="container">
+            <div class="app-content">
+                <div class="app-text">
+                    <h2>Baixe nosso app</h2>
+                    <p>Tenha o TexPay sempre na palma da sua mão. Disponível para iOS e Android.</p>
+                    
+                    <div class="app-features">
+                        <div class="app-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Interface moderna e intuitiva</span>
+                        </div>
+                        <div class="app-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Notificações em tempo real</span>
+                        </div>
+                        <div class="app-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Controle total das suas finanças</span>
+                        </div>
+                        <div class="app-feature">
+                            <span class="check-icon">✓</span>
+                            <span>Suporte offline para consultas</span>
+                        </div>
+                    </div>
+
+                    <div class="download-stores">
+                        <div class="store-button">
+                            <div class="store-icon">🍎</div>
+                            <div>
+                                <small>Baixar na</small>
+                                <strong>App Store</strong>
+                            </div>
+                        </div>
+                        <div class="store-button">
+                            <div class="store-icon">📱</div>
+                            <div>
+                                <small>Baixar no</small>
+                                <strong>Google Play</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="app-image">
+                    <div class="phone-large">
+                        <div class="phone-screen-large">
+                            <div class="app-interface">
+                                <div class="app-header-large">
+                                    <span>Olá, João! 👋</span>
+                                    <div class="notification-icon">🔔</div>
+                                </div>
+                                <div class="balance-card">
+                                    <div class="balance-label">Saldo disponível</div>
+                                    <div class="balance-amount">R$ 12.450,30</div>
+                                </div>
+                                <div class="quick-actions">
+                                    <div class="action">💸 PIX</div>
+                                    <div class="action">💳 Cartão</div>
+                                    <div class="action">📊 Investir</div>
+                                    <div class="action">📱 Recarga</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2>Perguntas frequentes</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>O TexPay é um banco real?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! O TexPay é uma instituição financeira autorizada e regulamentada pelo Banco Central do Brasil.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Posso usar meu cartão no exterior?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! Nosso cartão funciona em qualquer lugar do mundo onde a bandeira for aceita.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Como funciona o PIX?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>O PIX é instantâneo e gratuito. Você pode enviar e receber dinheiro 24h por dia usando CPF, e-mail, telefone ou QR Code.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Existe limite para transferências?</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Os limites são personalizados de acordo com seu perfil e podem ser ajustados pelo app.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Pronto para começar?</h2>
+                <p>Abra sua conta gratuita agora e descubra um novo jeito de cuidar do seu dinheiro.</p>
+                <button class="btn-primary large">Abrir minha conta gratuita</button>
+                <small>✓ Sem taxa de abertura ✓ Sem mensalidade ✓ Cartão grátis</small>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contato">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>TexPay</h3>
+                    <p>O banco digital que pensa em você. Simples, seguro e sem complicação.</p>
+                    <div class="social-links">
+                        <a href="#">📘</a>
+                        <a href="#">📷</a>
+                        <a href="#">🐦</a>
+                        <a href="#">💼</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Produtos</h4>
+                    <ul>
+                        <li><a href="#">Conta digital</a></li>
+                        <li><a href="#">Cartão de crédito</a></li>
+                        <li><a href="#">Investimentos</a></li>
+                        <li><a href="#">PIX</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Suporte</h4>
+                    <ul>
+                        <li><a href="#">Central de ajuda</a></li>
+                        <li><a href="#">Fale conosco</a></li>
+                        <li><a href="#">Status do sistema</a></li>
+                        <li><a href="#">Ouvidoria</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#">Sobre nós</a></li>
+                        <li><a href="#">Carreiras</a></li>
+                        <li><a href="#">Imprensa</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <div class="contact-info">
+                        <p>📞 0800 123 4567</p>
+                        <p>📧 contato@texpay.com.br</p>
+                        <p>📍 São Paulo, SP</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2024 TexPay. Todos os direitos reservados.</p>
+                    <div class="legal-links">
+                        <a href="#">Termos de uso</a>
+                        <a href="#">Política de privacidade</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+                <div class="footer-certifications">
+                    <span>🏦 Regulamentado pelo Banco Central</span>
+                    <span>🛡️ Seus depósitos protegidos pelo FGC</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

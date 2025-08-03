@@ -1,0 +1,6 @@
+<!-- assets/icons/pix.svg -->
+<svg width="48" height="48" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="10" width="20" height="4" rx="2" fill="#E50914"></rect>
+  <path d="M12 2L14 4H10L12 2Z" fill="#E50914"></path>
+  <path d="M12 22L10 20H14L12 22Z" fill="#E50914"></path>
+</svg>
